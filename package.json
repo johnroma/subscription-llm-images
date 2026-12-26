@@ -1,6 +1,6 @@
 {
   "name": "subscription-llm-images",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "private": true,
   "description": "Local HTTP image generation through subscription-backed LLM CLIs",
   "type": "module",
@@ -17,7 +17,7 @@
     "test": "vitest run test"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.13",
+    "@hono/node-server": "^2.2.0",
     "hono": "^5.0.5",
     "sharp": "^0.35.6",
     "zod": "^4.6.7"
